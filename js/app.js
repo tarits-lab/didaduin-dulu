@@ -166,7 +166,7 @@ const logoDieEl = document.getElementById('logo-die');
 logoDieEl.innerHTML = buildDieSvg(6);
 logoDieEl.addEventListener('click', () => {
   renderHeaderTyto('grumpy');
-  tytoSay('Eh, salah dadu! Aku burung hantu, bukan dadu! 😤');
+  tytoSay('Eh, salah dadu! Pencet yang di bawah, bukan dadu itu! 😤');
 });
 
 document.getElementById('tyto-main-wrap').addEventListener('click', () => {
