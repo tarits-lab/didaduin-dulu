@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dadu Dulu! — Belajar Peluang dengan Dadu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <table class="header-table">
+      <tr>
+        <td class="header-left">
+          <div class="title-row">
+            <div class="logo-die" id="logo-die" title="Jangan pencet dadunya!"></div>
+            <h1>DADU DULU!</h1>
+          </div>
+          <div class="header-desc-box">
+            Belajar peluang itu gampangnya ya cuma soal: "seberapa mungkin sesuatu terjadi?" Dan dadu itu alat paling enak buat mulai.
+          </div>
+        </td>
+        <td class="header-right">
+          <div class="tyto-box">
+            <div class="tyto-main-wrap" id="tyto-main-wrap">
+              <div class="tyto-bubble" id="tyto-bubble">Klik aku atau mulai lempar!</div>
+              <div id="tyto-header-slot" style="width:100%;height:100%;"></div>
+            </div>
+            <button class="odds-trigger" id="odds-trigger">🦉 ODDS<br>BOX</button>
+          </div>
+        </td>
+      </tr>
+    </table>
+
+    <div class="selector">
+      <p>Mau pakai berapa dadu?</p>
+      <div class="pills" id="pills"></div>
+    </div>
+
+    <div class="stage-wrap">
+      <div class="tyto-peek-head" id="tyto-peek-head"></div>
+      <div class="dice-stage" id="dice-stage"></div>
+    </div>
+
+    <div class="action-bar">
+      <button class="btn-roll" id="roll-btn">LEMPAR!</button>
+      <button class="btn-history" id="btn-history">
+        📜 RIWAYAT <span class="history-count" id="history-count">0</span>
+      </button>
+    </div>
+
+    <div id="result-area">
+      <p class="empty-hint">Tekan LEMPAR buat mulai</p>
+    </div>
+  </div>
+
+  <!-- MODAL ODDS BOX -->
+  <div class="modal-overlay" id="odds-overlay">
+    <div class="modal-box" id="odds-modal">
+      <div class="modal-peek" id="odds-peek"></div>
+      <div class="modal-header">
+        <span>🦉 TYTO'S ODDS BOX (GENERAL)</span>
+        <button class="modal-close" id="odds-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="odds-category" id="odds-category">FUN FACT</div>
+        <div class="odds-text" id="odds-text">...</div>
+      </div>
+      <div class="odds-nav">
+        <button class="odds-nav-btn" id="odds-prev">◀ PREV</button>
+        <span class="odds-counter" id="odds-counter">1 / 1</span>
+        <button class="odds-nav-btn" id="odds-next">NEXT ▶</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL RIWAYAT -->
+  <div class="modal-overlay" id="history-overlay">
+    <div class="modal-box" id="history-modal">
+      <div class="modal-peek" id="history-peek"></div>
+      <div class="modal-header history-header">
+        <span>📜 RIWAYAT LEMPARAN</span>
+        <button class="modal-close" id="history-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="history-list" id="history-list"></div>
+      </div>
+      <div class="history-modal-footer">
+        <span class="history-note" id="history-note">Klik item buat lihat lagi penjelasannya!</span>
+        <button class="btn-clear-history" id="btn-clear-history">🗑 HAPUS SEMUA</button>
+      </div>
+    </div>
+  </div>
+
+  <!--Back Button-->
+  <button class="btn-to-top" id="btn-to-top" aria-label="balik ke atas">  ▲ KE ATAS
+  </button>
+  
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
